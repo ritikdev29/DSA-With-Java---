@@ -13,7 +13,7 @@ public class PyramidStructure {
 
     public static void ritikname() {
         for (int i = 1; i <= 2; i++) {
-            System.out.println("hello world !");
+            System.out.println("hello world ! I am rK.");
 
         }
     }
