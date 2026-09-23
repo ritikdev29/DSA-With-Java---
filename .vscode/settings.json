@@ -1,5 +1,20 @@
 {
     "code-runner.executorMap": {
         "java": "cd $dir && javac -d ./bin $fileName && java -cp ./bin $fileNameWithoutExt"
-    }
+    },
+    "java.project.sourcePaths": [
+        "patternpart1",
+        "function_and_method",
+        "Pattern Part_2 Advance",
+        "Loop control",
+        "Arrays",
+        "6.Variable and DataType",
+        "18.oops",
+        "17.Bit manipulation",
+        "16. Strings",
+        "15. 2D arrays",
+        "14. Basic sorting algorithm",
+        "11.Function and method",
+        "20.Divide and conquers"
+    ]
 }
