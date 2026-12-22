@@ -9,9 +9,10 @@ public class data_type {
         boolean var = false;
         System.out.println("Boolean valus is : " + var);
     }
+
     {
-        //use method scope                   
-        
+        // use method scope
+
     }
-    
+
 }
