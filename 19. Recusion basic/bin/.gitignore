@@ -1,0 +1,9 @@
+#ignore java file class
+*.class
+
+#Ignore bin folder
+bin/
+
+#ignore compile output
+out/
+build/
