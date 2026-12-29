@@ -13,7 +13,8 @@ public class Print_Incre_order_04 {
     }
 
     public static void main(String[] args) {
-        Print_inc(5);
+        int n = 5;
+        Print_inc(n);
 
     }
 
